@@ -15,7 +15,7 @@
         { src: 'assets/images/chair-black-front.png', kicker: 'חומרים', title: 'עור PU + שלדת פלדה', sub: 'אריזה 150 × 76 × 110 ס״מ' },
         { src: 'assets/images/chair-navy-controls.png', kicker: 'צבעי קטלוג', title: 'חום / בז / כחול', sub: 'בתמונות: שמנת · נייבי · שחור' },
         { src: 'assets/images/chair-black-controls.png', kicker: 'שחור', title: 'לוח שליטה', sub: 'תפעול פשוט מכל זווית' },
-        { src: 'assets/images/chair-cream-hires.png', kicker: 'מחיר מפעל', title: '₪4,900', sub: 'אחריות יצרן לשנה' }
+        { src: 'assets/images/chair-cream-hires.png', kicker: 'מחיר מפעל', title: '₪5,500', sub: 'אחריות יצרן לשנה' }
     ];
     var HOLD = 2800;
     var fadeTimer = null;

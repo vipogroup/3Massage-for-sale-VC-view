@@ -16,7 +16,7 @@
     ];
 
     const DEFAULT_ORIGIN = { name: 'באר יעקב', lat: 31.9386, lon: 34.8374 };
-    const DEFAULT_DELIVERY = { basePrice: 400, includedKm: 40, extraPer10Km: 50 };
+    const DEFAULT_DELIVERY = { basePrice: 500, includedKm: 40, extraPer10Km: 50 };
 
     let appConfig = null;
     let isSubmitting = false;
@@ -92,7 +92,7 @@
             const n = Number(String(el.textContent).replace(/[^\d]/g, ''));
             if (n) return n;
         }
-        return 4900;
+        return 5500;
     }
 
     function formatMoney(amount) {
@@ -918,7 +918,7 @@
           <div class="order-price-breakdown">
             <div class="order-price-line">
               <span>כורסה (מחיר מכולה)</span>
-              <span id="orderProductPrice" class="order-product-price">₪4,900</span>
+              <span id="orderProductPrice" class="order-product-price">₪5,500</span>
             </div>
             <div class="order-price-line" id="orderDeliveryLine" hidden>
               <span id="orderDeliveryLabelText">משלוח</span>
@@ -926,7 +926,7 @@
             </div>
             <div class="order-price-line order-price-line-total">
               <span>סה״כ לתשלום</span>
-              <span id="orderTotalPrice" class="order-price-now">₪4,900</span>
+              <span id="orderTotalPrice" class="order-price-now">₪5,500</span>
             </div>
           </div>
           <span class="order-price-was original-price">מחיר שוק: ₪12,000</span>
